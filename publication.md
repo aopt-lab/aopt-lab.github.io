@@ -9,11 +9,16 @@ title: 田邊研究室
 
 ## 査読付きジャーナル論文
 
-### 2025
+### 2026
 
 * Keisuke Korogi, Ryoji Tanabe: **Speeding up Local Search for the Indicator-based Subset Selection Problem by a Candidate List Strategy**, [IEEE Transactions on Evolutionary Computation](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=4235), [pdf](https://arxiv.org/abs/2503.04224), [supplement](https://raw.githubusercontent.com/rogi52/issp_ls_clist/main/tevc2025_issp_supp.pdf), [code](https://github.com/rogi52/issp_ls_clist) , [link](https://ieeexplore.ieee.org/document/10874145)
 
 ## 査読付き国際会議論文
+
+### 2027
+
+* Keisuke Korogi and Ryoji Tanabe: **Dynamic Programming for the Indicator-based Subset Selection Problem with IGD, IGD$^+$, R2, and NR2 in Bi-objective Optimization**, Proc. International Conference on Evolutionary Multi-Criterion Optimization [(EMO2027)](https://www.emo2027.org/), pdf
+* Keisuke Korogi and Ryoji Tanabe: **Benchmarking Stopping Criteria for Evolutionary Multiobjective Optimization under the Selected Subset Scenario**, Proc. International Conference on Evolutionary Multi-Criterion Optimization [(EMO2027)](https://www.emo2027.org/), pdf
 
 ### 2026
 
@@ -43,6 +48,10 @@ title: 田邊研究室
 
 ### 2026
 
+* 興呂木啓祐, 田邊遼司: 指標に基づく部分集合選択問題に対する multi-fidelity search の検討, [進化計算シンポジウム2026](https://www.jpnsec.org/symposium202603.html), 愛知県名古屋市, 12月
+* 北村憲志, 田邊遼司: ハイパーパラメータ設定が進化型多目的最適化における停止条件の性能に与える影響, [進化計算シンポジウム2026](https://www.jpnsec.org/symposium202603.html), 愛知県名古屋市, 12月
+* 最上龍一, 田邊遼司: 選好に基づく進化型多目的最適化における自動アルゴリズム構成, [進化計算シンポジウム2026](https://www.jpnsec.org/symposium202603.html), 愛知県名古屋市, 12月
+* 梅津大河, 田邊遼司: 進化アルゴリズムの最適な探索停止時期の予測, [進化計算シンポジウム2026](https://www.jpnsec.org/symposium202603.html), 愛知県名古屋市, 12月
 * 興呂木啓祐, 田邊遼司: 無限アーカイブから選択した部分解集合に基づく進化型多目的最適化アルゴリズムの停止条件, [インテリジェント・システム・シンポジウム2026](https://sites.google.com/view/fan2026/ホーム), 福知山公立大学, 9月
 * 最上龍一, 田邊遼司:  選好に基づく進化型多目的最適化におけるRegion of Interestの定義の再考, [人工知能学会全国大会2026](https://www.ai-gakkai.or.jp/jsai2026/), 群馬県高崎市, 6月
 	

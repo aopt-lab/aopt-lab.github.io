@@ -5,7 +5,15 @@ title: 田邊研究室
 
 ### お知らせ
 
-* 2026年9月10日: 興呂木さん (D1) が福知山公立大学で開催される[インテリジェント・システム・シンポジウム2026](https://sites.google.com/view/fan2026/ホーム)で発表します:
+* 2026年12月02日 [興呂木さん](https://rogi52.github.io/) (D2) の2本の論文が進化型多目的最適化 (EMO) に特化した国際会議[EMO2027](https://www.emo2027.org/)に採択されました. 前者は多目的最適化における解集合の質を評価する指標 (IGD, IGD$^+$, R2, NR2) に共通する性質を明らかにし, 各指標の部分集合選択問題に対する多項式時間アルゴリズムを提案しています. 後者は進化型多目的最適化における停止条件を, 探索中に得られた全ての非劣解の部分集合を意思決定者に提示するシナリオにて, ベンチマーキングしています:
+    * Keisuke Korogi and Ryoji Tanabe: Dynamic Programming for the Indicator-based Subset Selection Problem with IGD, IGD$^+$, R2, and NR2 in Bi-objective Optimization, pdf
+    * Keisuke Korogi and Ryoji Tanabe: Benchmarking Stopping Criteria for Evolutionary Multiobjective Optimization under the Selected Subset Scenario, pdf			
+* 2026年12月02日: [興呂木さん](https://rogi52.github.io/) (D2), 北村さん, [最上さん](https://ryuichi-mogami.github.io/) (M2), 梅津さん (B4) が名古屋市で開催される[進化計算シンポジウム2026](https://www.jpnsec.org/symposium202603.html)で発表します:
+    * 興呂木啓祐, 田邊遼司: 指標に基づく部分集合選択問題に対する multi-fidelity search の検討
+    * 北村憲志, 田邊遼司: ハイパーパラメータ設定が進化型多目的最適化における停止条件の性能に与える影響
+    * 最上龍一, 田邊遼司: 選好に基づく進化型多目的最適化における自動アルゴリズム構成
+    * 梅津大河, 田邊遼司: 進化アルゴリズムの最適な探索停止時期の予測
+* 2026年9月10日: [興呂木さん](https://rogi52.github.io/) (D1) が福知山公立大学で開催される[インテリジェント・システム・シンポジウム2026](https://sites.google.com/view/fan2026/ホーム)で発表します:
     * 興呂木啓祐, 田邊遼司: 無限アーカイブから選択した部分解集合に基づく進化型多目的最適化アルゴリズムの停止条件
 * 2026年05月27日 最上さん (M2) の論文が, 進化計算分野トップ国際会議の1つである[PPSN2026](https://ppsn2026.disi.unitn.it/)に採択されました. 選好に基づく進化型多目的最適化において, 非正規化空間と正規化空間のどちらを対象とするかでregion of interest (ROI) が大きく変化することを解析で明らかにしています. 実応用はもちろん, ベンチマーキングにおいても有益な知見が得られています.
     * Ryuichi Mogami and Ryoji Tanabe: Effects of Objective Normalization on Regions of Interest in Preference-Based Evolutionary Multi-Objective Optimization, [pdf](https://arxiv.org/abs/2606.16382), poster
